@@ -1,6 +1,20 @@
 <!doctype html>
 <html lang="en-IN">
 <head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    analytics_storage: localStorage.getItem('tao-consent') === 'yes' ? 'granted' : 'denied',
+    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500
+  });
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WPCMGFBB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy | Tao Cafe &amp; Stay</title>
@@ -20,7 +34,6 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..900&family=Caveat:wght@500;700&family=DM+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="/assets/css/site.css">
 
-<script>window.TAO_GA = "G-GPNTX4Z409"; window.TAO_GTM = "";</script>
 <script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
 
 <script type="module" src="/assets/js/site.js"></script>
@@ -35,7 +48,7 @@
 <article class="prose">
 <p>This website has no forms, no accounts and no ads. If you message us on WhatsApp or Instagram, that conversation is handled by those apps under their own privacy terms.</p>
 <h2>Analytics</h2>
-<p>If you click "That's fine" on the cookie notice, the site loads Google Analytics so we can see which pages are read and roughly where visitors come from. Google sets cookies to do this. If you click "No thanks", Google Analytics is not loaded and no analytics cookies are set. Your choice is kept in your browser; clear your site data to be asked again.</p>
+<p>The site uses Google Tag Manager and Google Analytics in Google's consent mode. Until you click "That's fine" on the cookie notice, no analytics cookies are set and Google only receives basic, cookieless signals (for example that a page was viewed). If you click "That's fine", Google Analytics may set cookies so we can see which pages are read and roughly where visitors come from. If you click "No thanks", cookies stay off. Your choice is kept in your browser; clear your site data to be asked again.</p>
 <h2>Fonts and maps</h2>
 <p>Fonts are loaded from Google Fonts. The 3D valley is drawn from public elevation data stored on this site; no map service tracks you.</p>
 <h2>Contact</h2>
