@@ -17,7 +17,7 @@
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM summary">
 <link rel="alternate" type="application/rss+xml" href="/blog/feed.xml" title="Tao journal">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wdth,wght@75..100,300..700&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..900&family=Caveat:wght@500;700&family=DM+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="/assets/css/site.css">
 
 <script>window.TAO_GA = "G-GPNTX4Z409"; window.TAO_GTM = "";</script>
@@ -28,25 +28,27 @@
 <link rel="modulepreload" href="/assets/js/valley.js"><link rel="preload" href="/assets/terrain/kullu.json" as="fetch" crossorigin><link rel="preload" href="/assets/terrain/kullu.bin" as="fetch" crossorigin media="(min-width: 821px) and (pointer: fine)"><link rel="preload" href="/assets/terrain/kullu-sm.bin" as="fetch" crossorigin media="(max-width: 820px), (pointer: coarse)">
 </head>
 <body>
-<header class="site-head"><a class="brand" href="/"><img src="/assets/img/logo-mark.png" alt="" width="34" height="34"><span>Tao</span><small>cafe &amp; stay</small></a><nav><a href="/#house">The house</a><a href="/#rooms">Rooms</a><a href="/#days">Days</a><a href="/blog/">Journal</a><a href="/#contact">Stay</a></nav></header>
+<header class="site-head"><a class="brand" href="/"><img src="/assets/img/logo-mark.png" alt="" width="34" height="34"><span>Tao</span><small>cafe &amp; stay</small></a><nav><a href="/#house">The house</a><a href="/#rooms">Rooms</a><a href="/#getting-here">Getting here</a><a href="/blog/">Journal</a><a href="/#contact">Contact</a></nav></header>
 <main>
-
+<!-- The home page body (design restored 6 Dec 2026). Prices, phone and links are written in here; keep them in step with BIZ in build.py. -->
 <section class="journey" data-chapter="01" data-title="The valley" aria-label="The journey up to Tao Cafe &amp; Stay">
   <div class="journey-sticky">
     <div class="journey-fallback" role="img" aria-label="Living room at Tao Cafe &amp; Stay with sofas and windows looking over the Manali valley"></div>
     <canvas id="valley" aria-hidden="true"></canvas>
     <div class="chapters">
-      <div class="chapter chapter-title" data-in="0" data-out="0.1">
+      <div class="chapter chapter-title" data-in="0" data-out="0.13">
         <span class="caps">Sajla · Manali · 2,050 m</span>
         <h1>Tao <em>cafe &amp; stay</em></h1>
         <p>Quietly beautiful. Two rooms and a small cafe in an apple orchard above Manali.</p>
       </div>
-      <div class="chapter" data-in="0.13" data-out="0.26"><span class="caps">The Kullu valley</span><p class="big">The Beas runs north to Manali. Above the deodar forest, <em>the snow starts.</em></p></div>
-      <div class="chapter" data-in="0.3" data-out="0.43"><span class="caps">Past Naggar</span><p class="big">Sajla sits on the left bank of the Beas, <em>twenty minutes below Manali.</em></p></div>
-      <div class="chapter" data-in="0.5" data-out="0.61"><span class="caps">Sajla, from above</span><p class="big">One house in the middle of an apple orchard, <em>2,050 m up.</em></p></div>
-      <div class="chapter" data-in="0.65" data-out="0.8"><span class="caps">All the way round</span><p class="big">Apple trees on every side. The village below. <em>The Pir Panjal behind.</em></p></div>
-      <div class="chapter chapter-end" data-in="0.87" data-out="1"><span class="caps">Nightfall</span><p class="big">The lights come on, the valley goes quiet. <em>Stay a while.</em></p>
-        <p><a class="btn" href="https://wa.me/919148521200?text=Hi%20Tao%2C%20I%27d%20like%20to%20ask%20about%20staying%20with%20you.">Ask about dates</a><a class="btn btn-ghost" href="#house">See the house</a></p></div>
+      <div class="chapter" data-in="0.13" data-out="0.24"><span class="caps">The Kullu valley</span><p class="big">The Beas runs north to Manali. Above the deodar forest, the snow starts.</p></div>
+      <div class="chapter" data-in="0.27" data-out="0.37"><span class="caps">Past Naggar</span><p class="big">Sajla is on the left bank of the Beas, twenty minutes below Manali.</p></div>
+      <div class="chapter" data-in="0.42" data-out="0.52"><span class="caps">Sajla, from above</span><p class="big">There it is. One house in the middle of an apple orchard, 2,050 m up.</p></div>
+      <div class="chapter" data-in="0.55" data-out="0.65"><span class="caps">All the way round</span><p class="big">Apple trees on every side. The village below. The Pir Panjal behind.</p></div>
+      <div class="chapter" data-in="0.67" data-out="0.78"><span class="caps">The last bit</span><p class="big">The road ends in the village. Five minutes on foot, through the trees.</p></div>
+      <div class="chapter" data-in="0.81" data-out="0.9"><span class="caps">Tao</span><p class="big">The lights are on. Someone has put the kettle on.</p></div>
+      <div class="chapter chapter-end" data-in="0.93" data-out="1"><span class="caps">From the sit-out</span><p class="big">Manali's lights below. Snow above. Two rooms, no traffic.</p>
+        <p><a class="btn" href="https://wa.me/919148521200?text=Hi%20Tao%2C%20I%27d%20like%20to%20ask%20about%20staying%20with%20you.">WhatsApp us</a><a class="btn btn-ghost" href="#rooms">See the rooms</a></p></div>
     </div>
     <div class="places" aria-hidden="true"></div>
     <div class="journey-loader" aria-hidden="true"><img src="/assets/img/logo-mark.png" alt="" width="120" height="120"><span class="caps">Loading the valley</span></div>
@@ -55,81 +57,140 @@
   </div>
 </section>
 
-<section id="sajla" class="lux-intro" data-chapter="02" data-title="Sajla">
-  <div class="lux-lede">
-    <span class="caps chap"><b>02</b>Sajla</span>
-    <h2>Quietly beautiful, <em>and a little out of the way.</em></h2>
-    <p class="lede-big">Tao Cafe &amp; Stay is a two-room guesthouse and ten-seat cafe in Sajla, Manali, inside a working apple orchard at 2,050 m. The family who run it live downstairs. The road ends in the village; the last five minutes are on foot, through the apple trees.</p>
+<section id="sajla" class="story-sajla" data-chapter="02" data-title="Sajla">
+  <div class="lede">
+    <div><span class="caps chap"><b>02</b>Sajla</span><h2>The village at the <em>end of the road.</em></h2></div>
+    <div>
+      <p class="lede-big">Tao Cafe &amp; Stay is a two-room guesthouse and ten-seat cafe in Sajla, Manali, inside a working apple orchard at 2,050 m. The family who run it live downstairs. There is no road to the door, which is most of the point.</p>
+    </div>
   </div>
-  <figure class="lux-wide"><picture><source srcset="/assets/img/valley-view.webp" type="image/webp"><img src="/assets/img/valley-view.jpg" alt="The Kullu valley seen from the orchard at Tao" width="1050" height="1400" loading="lazy" decoding="async"></picture></figure>
+  <div class="sajla-media">
+    <figure class="sajla-video"><video class="clip" muted loop playsinline preload="none" data-poster="/assets/video/sajla-waterfall.jpg" aria-label="Sajla waterfall in the forest"><source src="/assets/video/sajla-waterfall.mp4" type="video/mp4"></video><figcaption>Sajla waterfall, a walk from the house</figcaption></figure>
+    <figure data-tilt><picture><source srcset="/assets/img/sajla-village.webp" type="image/webp"><img src="/assets/img/sajla-village.jpg" alt="Sajla village below deodar-covered mountains" width="1350" height="1800" loading="lazy" decoding="async"></picture><figcaption>Sajla village</figcaption></figure>
+    <figure data-tilt><picture><source srcset="/assets/img/village-shrine.webp" type="image/webp"><img src="/assets/img/village-shrine.jpg" alt="Wooden shrine on a lawn in the village with mountains behind" width="1200" height="900" loading="lazy" decoding="async"></picture><figcaption>The village shrine</figcaption></figure>
+  </div>
   <div class="facts"><dl>
     <div><dt>Where</dt><dd>Sajla, Manali</dd></div>
-    <div><dt>From Manali town</dt><dd>20 minutes</dd></div>
+    <div><dt>From Manali town</dt><dd>20 min by car</dd></div>
     <div><dt>Altitude</dt><dd>2,050 m</dd></div>
     <div><dt>Guest rooms</dt><dd>Two</dd></div>
+    <div><dt>Cafe</dt><dd>Ten seats</dd></div>
+    <div><dt>Nearest traffic</dt><dd>Down the hill</dd></div>
+    <div><dt>Check-in / out</dt><dd>12:00 / 10:00</dd></div>
+    <div><dt>Pets</dt><dd>Welcome, free</dd></div>
   </dl></div>
 </section>
 
-<section class="lux-house" id="house" data-chapter="03" data-title="The house">
-  <figure class="lux-bleed"><picture><source srcset="/assets/img/living-valley.webp" type="image/webp"><img src="/assets/img/living-valley.jpg" alt="Living room at Tao: sofas, cushions and the valley through tall windows" width="1600" height="1066" loading="lazy" decoding="async"></picture></figure>
-  <div class="lux-cols">
-    <div>
-      <span class="caps chap"><b>03</b>The house</span>
-      <h2>A whole floor under <em>a pine ceiling.</em></h2>
-      <p>Two bedrooms, two bathrooms with hot water, an open kitchen and a living room with the valley in most windows. In one corner, a covered sit-out with round white pillars and a low brick wall, looking straight into the apple trees.</p>
-      <p class="soft">Outside: a hammock between the trees, a firepit, a covered pavilion and an open-air shower.</p>
-    </div>
-    <figure class="lux-tall"><video class="clip" muted loop playsinline preload="none" data-poster="/assets/video/clouds-sitout.jpg" aria-label="Clouds rolling over the hills, seen from under the sit-out roof"><source src="/assets/video/clouds-sitout.mp4" type="video/mp4"></video><figcaption>From the sit-out</figcaption></figure>
-  </div>
-  <div class="lux-pair">
-    <figure><picture><source srcset="/assets/img/sitout.webp" type="image/webp"><img src="/assets/img/sitout.jpg" alt="Covered sit-out at Tao with cushions and a carpet, apple trees beyond" width="1600" height="1200" loading="lazy" decoding="async"></picture><figcaption>The sit-out</figcaption></figure>
-    <figure><picture><source srcset="/assets/img/living.webp" type="image/webp"><img src="/assets/img/living.jpg" alt="Living room with the triangular gable window and the door to the orchard" width="1600" height="1066" loading="lazy" decoding="async"></picture><figcaption>The gable window</figcaption></figure>
+<section class="ring" data-chapter="03" data-title="The walk up" aria-label="The walk up">
+  <div class="ring-sticky">
+    <div class="ring-head"><span class="caps chap"><b>03</b>The walk up</span><h2>Five minutes, past houses and <em>apple trees.</em></h2><p class="soft">Pack so you can carry it. We'll meet you at the bottom.</p></div>
+    <div class="ring-stage"><div class="ring-inner">
+      <figure><picture><source srcset="/assets/img/orchard-path.webp" type="image/webp"><img src="/assets/img/orchard-path.jpg" alt="Stone path through the apple orchard in sun" width="900" height="1200" loading="lazy" decoding="async"></picture><figcaption>The path up</figcaption></figure>
+      <figure><picture><source srcset="/assets/img/valley-view.webp" type="image/webp"><img src="/assets/img/valley-view.jpg" alt="The Kullu valley seen from the orchard" width="900" height="1200" loading="lazy" decoding="async"></picture><figcaption>Look back down</figcaption></figure>
+      <figure><picture><source srcset="/assets/img/pavilion-full.webp" type="image/webp"><img src="/assets/img/pavilion-full.jpg" alt="Covered pavilion among the apple trees with cushioned benches" width="1200" height="900" loading="lazy" decoding="async"></picture><figcaption>Halfway: the pavilion</figcaption></figure>
+      <figure><picture><source srcset="/assets/img/apple-leaves.webp" type="image/webp"><img src="/assets/img/apple-leaves.jpg" alt="Sunlit apple trees in the orchard" width="1200" height="900" loading="lazy" decoding="async"></picture><figcaption>The orchard</figcaption></figure>
+      <figure><picture><source srcset="/assets/img/orchard-sunset.webp" type="image/webp"><img src="/assets/img/orchard-sunset.jpg" alt="Apple orchard under a golden sunset sky" width="1800" height="1350" loading="lazy" decoding="async"></picture><figcaption>The light up here</figcaption></figure>
+      <figure><picture><source srcset="/assets/img/hammock.webp" type="image/webp"><img src="/assets/img/hammock.jpg" alt="Hammock strung between apple trees in the orchard" width="1440" height="960" loading="lazy" decoding="async"></picture><figcaption>Someone left a hammock</figcaption></figure>
+      <figure><picture><source srcset="/assets/img/sitout-chai.webp" type="image/webp"><img src="/assets/img/sitout-chai.jpg" alt="Two glasses of chai on the sit-out wall over the orchard" width="1012" height="1800" loading="lazy" decoding="async"></picture><figcaption>Chai's ready</figcaption></figure>
+      <figure><picture><source srcset="/assets/img/wind-chimes.webp" type="image/webp"><img src="/assets/img/wind-chimes.jpg" alt="Wind chimes on the eaves at dusk over the orchard" width="1350" height="1800" loading="lazy" decoding="async"></picture><figcaption>Arrived</figcaption></figure>
+    </div></div>
   </div>
 </section>
 
-<section id="rooms" class="lux-rooms" data-chapter="04" data-title="Rooms">
-  <div class="lux-lede"><span class="caps chap"><b>04</b>Rooms</span><h2>Two rooms. <em>That's all of them.</em></h2>
-    <p class="soft">Take one, or take the whole floor with the kitchen, living room and sit-out to yourselves.</p></div>
+<section class="house" id="house" data-chapter="04" data-title="The house">
+  <figure class="tall" data-tilt><video class="clip" muted loop playsinline preload="none" data-poster="/assets/video/clouds-sitout.jpg" aria-label="Clouds rolling over the hills, seen from under the sit-out roof"><source src="/assets/video/clouds-sitout.mp4" type="video/mp4"></video><figcaption>Clouds going past the sit-out</figcaption></figure>
+  <div class="copy">
+    <span class="caps chap"><b>04</b>The house</span>
+    <h2>A whole floor under a <em>pine ceiling.</em></h2>
+    <p>The guest floor has two bedrooms, two bathrooms with hot water, an open kitchen and a living room with valley views from most windows. The sun comes in all day. In one corner is a covered sit-out under the pine ceiling, with round white pillars, a low brick wall and a bench, looking straight into the apple trees.</p>
+    <p>Outside, guests have the whole garden: a hammock between apple trees, a firepit, a barbecue, a covered pavilion with a desk, and an open-air shower under the sky.</p>
+  </div>
+  <figure class="wide" data-tilt><picture><source srcset="/assets/img/living-full.webp" type="image/webp"><img src="/assets/img/living-full.jpg" alt="Living room at Tao with a pine ceiling, sofas and big windows" width="1800" height="1350" loading="lazy" decoding="async"></picture><figcaption>Living room</figcaption></figure>
+  <div class="house-gallery">
+    <figure class="hg-big" data-tilt><picture><source srcset="/assets/img/living-valley.webp" type="image/webp"><img src="/assets/img/living-valley.jpg" alt="Living room at Tao: sofas, cushions and the valley through tall windows" width="1600" height="1066" loading="lazy" decoding="async"></picture><figcaption>The living room, valley side</figcaption></figure>
+    <figure data-tilt><picture><source srcset="/assets/img/living-wide.webp" type="image/webp"><img src="/assets/img/living-wide.jpg" alt="Wide view of the living room with the pine ceiling and a round cane chair" width="1600" height="1066" loading="lazy" decoding="async"></picture><figcaption>Under the pine ceiling</figcaption></figure>
+    <figure data-tilt><picture><source srcset="/assets/img/living.webp" type="image/webp"><img src="/assets/img/living.jpg" alt="Living room with the triangular gable window and the open door to the orchard" width="1600" height="1066" loading="lazy" decoding="async"></picture><figcaption>The gable window</figcaption></figure>
+    <figure data-tilt><picture><source srcset="/assets/img/sitout.webp" type="image/webp"><img src="/assets/img/sitout.jpg" alt="Covered sit-out at Tao with cushions and a carpet, apple trees beyond" width="1600" height="1200" loading="lazy" decoding="async"></picture><figcaption>The sit-out</figcaption></figure>
+    <figure data-tilt><picture><source srcset="/assets/img/kitchen-full.webp" type="image/webp"><img src="/assets/img/kitchen-full.jpg" alt="Open kitchen at Tao with a stone counter and stools" width="1600" height="1200" loading="lazy" decoding="async"></picture><figcaption>The kitchen</figcaption></figure>
+  </div>
+</section>
+
+<section id="rooms" data-chapter="05" data-title="Rooms">
+  <div class="lede" style="margin-bottom:64px"><div><span class="caps chap"><b>05</b>Rooms</span><h2>Two rooms. <em>That's all of them.</em></h2></div>
+  <div><p class="soft">Book one room, or take the whole floor and have the kitchen, living room and sit-out to yourselves.</p></div></div>
   <div class="rooms">
-    <article class="room"><picture><source srcset="/assets/img/room-two.webp" type="image/webp"><img src="/assets/img/room-two.jpg" alt="Room with a private bathroom at Tao: wooden king bed, grey quilt and patterned rugs" width="1600" height="1066" loading="lazy" decoding="async"></picture>
-      <h3>King Room, private bathroom</h3><span class="price">₹2,500 a night</span>
-      <ul><li>King bed, sleeps two</li><li>Attached bathroom, hot water</li><li>Mountain view</li></ul></article>
-    <article class="room"><picture><source srcset="/assets/img/room-telescope.webp" type="image/webp"><img src="/assets/img/room-telescope.jpg" alt="The telescope room at Tao: king bed by a big window, telescope ready" width="1800" height="1350" loading="lazy" decoding="async"></picture>
+    <article class="room" data-tilt><picture><source srcset="/assets/img/room-two.webp" type="image/webp"><img src="/assets/img/room-two.jpg" alt="Room with a private bathroom at Tao: wooden king bed, grey quilt and patterned rugs" width="1440" height="960" loading="lazy" decoding="async"></picture>
+      <h3>King Room with Private Bathroom</h3><span class="price">₹2,500 a night</span>
+      <ul><li>King bed, sleeps two</li><li>Attached bathroom, hot water</li><li>Mountain view</li><li>Tea and coffee maker</li></ul></article>
+    <article class="room" data-tilt><picture><source srcset="/assets/img/room-telescope.webp" type="image/webp"><img src="/assets/img/room-telescope.jpg" alt="The telescope room at Tao: king bed by a big window, telescope ready" width="1800" height="1350" loading="lazy" decoding="async"></picture>
       <h3>The Telescope Room, shared bathroom</h3><span class="price">₹2,500 a night</span>
-      <ul><li>King bed, sleeps two</li><li>Bathroom across the hall, hot water</li><li>A telescope by the window</li></ul></article>
+      <ul><li>King bed, sleeps two</li><li>Bathroom across the hall, hot water</li><li>A telescope by the window</li><li>Big orchard window, morning sun</li></ul></article>
+    <div class="whole" data-tilt><h3>The whole upper floor</h3><span class="serif" style="font-size:22px">₹7,000 a night</span>
+      <span class="soft">Both bedrooms, both bathrooms, kitchen, living room, sit-out. Breakfast ₹350 per person. Weekly and monthly stays cost less.</span></div>
   </div>
-  <p class="lux-note">The whole upper floor, both rooms: ₹7,000 a night. Breakfast ₹350 per person. Weekly and monthly stays cost less.</p>
 </section>
 
-<section class="lux-days" id="days" data-chapter="05" data-title="Days &amp; evenings">
-  <div class="lux-lede"><span class="caps chap"><b>05</b>Days &amp; evenings</span><h2>Long days outside. <em>Clear nights.</em></h2></div>
-  <div class="lux-days-grid">
-    <figure class="d-video"><video class="clip" muted loop playsinline preload="none" data-poster="/assets/video/orchard-sunset.jpg" aria-label="Golden sunset over the ridge, rising through the orchard trees"><source src="/assets/video/orchard-sunset.mp4" type="video/mp4"></video><figcaption>Evening over the orchard</figcaption></figure>
-    <figure class="d-a"><picture><source srcset="/assets/img/roses-sky.webp" type="image/webp"><img src="/assets/img/roses-sky.jpg" alt="Roses against a deep blue sky by the house" width="975" height="1300" loading="lazy" decoding="async"></picture><figcaption>Roses by the door</figcaption></figure>
-    <figure class="d-b"><picture><source srcset="/assets/img/wind-chimes.webp" type="image/webp"><img src="/assets/img/wind-chimes.jpg" alt="Wind chimes on the eaves at dusk over the orchard" width="1200" height="1600" loading="lazy" decoding="async"></picture><figcaption>Dusk</figcaption></figure>
-    <figure class="d-c"><picture><source srcset="/assets/img/moon-telescope.webp" type="image/webp"><img src="/assets/img/moon-telescope.jpg" alt="The half moon through the telescope at Tao" width="1600" height="1200" loading="lazy" decoding="async"></picture><figcaption>Telescope night</figcaption></figure>
+<section class="mosaic" id="days" data-chapter="06" data-title="Days" aria-label="Flowers, brunch and fire">
+  <div class="mosaic-head"><span class="caps chap"><b>06</b>Days</span><h2>Roses by the door. Brunch under the trees. <em>Fire after dark.</em></h2></div>
+  <div class="mosaic-grid">
+    <figure class="t-tall" data-tilt><picture><source srcset="/assets/img/roses-sky.webp" type="image/webp"><img src="/assets/img/roses-sky.jpg" alt="Roses against a deep blue sky by the house" width="900" height="1200" loading="lazy" decoding="async"></picture><figcaption>Roses by the house</figcaption></figure>
+    <figure class="t-wide" data-tilt><picture><source srcset="/assets/img/long-table.webp" type="image/webp"><img src="/assets/img/long-table.jpg" alt="Brunch spread on a striped tablecloth in the orchard" width="1440" height="960" loading="lazy" decoding="async"></picture><figcaption>Brunch outside</figcaption></figure>
+    <figure class="" data-tilt><picture><source srcset="/assets/img/chai-floral.webp" type="image/webp"><img src="/assets/img/chai-floral.jpg" alt="Chai in an enamel cup on a floral tablecloth" width="900" height="1200" loading="lazy" decoding="async"></picture><figcaption>Chai, any hour</figcaption></figure>
+    <figure class="t-tall"><video class="clip" muted loop playsinline preload="none" data-poster="/assets/video/marigolds.jpg" aria-label="Marigolds in bloom in Sajla"><source src="/assets/video/marigolds.mp4" type="video/mp4"></video><figcaption>Marigolds</figcaption></figure>
+    <figure class="" data-tilt><picture><source srcset="/assets/img/cosmos.webp" type="image/webp"><img src="/assets/img/cosmos.jpg" alt="Pink cosmos flowers in the garden" width="900" height="1200" loading="lazy" decoding="async"></picture><figcaption>Cosmos in October</figcaption></figure>
+    <figure class="" data-tilt><picture><source srcset="/assets/img/pizza.webp" type="image/webp"><img src="/assets/img/pizza.jpg" alt="Wood-fired pizza with onion and chilli" width="900" height="1200" loading="lazy" decoding="async"></picture><figcaption>Pizza night</figcaption></figure>
+    <figure class="t-tall" data-tilt><picture><source srcset="/assets/img/white-rose.webp" type="image/webp"><img src="/assets/img/white-rose.jpg" alt="Backlit white rose with apple trees behind" width="900" height="1200" loading="lazy" decoding="async"></picture><figcaption>The white rose</figcaption></figure>
+    <figure class="" data-tilt><picture><source srcset="/assets/img/campfire.webp" type="image/webp"><img src="/assets/img/campfire.jpg" alt="Campfire burning in the orchard at night" width="900" height="1200" loading="lazy" decoding="async"></picture><figcaption>Fire after dark</figcaption></figure>
+    <figure class=""><video class="clip" muted loop playsinline preload="none" data-poster="/assets/video/cosmos.jpg" aria-label="White cosmos moving in the breeze"><source src="/assets/video/cosmos.mp4" type="video/mp4"></video><figcaption>White cosmos</figcaption></figure>
+    <figure class="" data-tilt><picture><source srcset="/assets/img/red-roses.webp" type="image/webp"><img src="/assets/img/red-roses.jpg" alt="Red roses in sun against the sky" width="900" height="1200" loading="lazy" decoding="async"></picture><figcaption>More roses</figcaption></figure>
   </div>
-  <ul class="lux-list">
-    <li>Breakfast made in the house, eaten outside</li>
-    <li>Films under the apple trees after dark</li>
-    <li>A telescope for clear nights, which is most of them</li>
-    <li>A walk to Sajla waterfall</li>
-  </ul>
 </section>
 
-<section class="contact" id="contact" data-chapter="06" data-title="Stay">
-  <span class="caps chap"><b>06</b>Stay</span>
-  <h2>Message us with <em>your dates.</em></h2>
-  <p class="contact-route">Delhi to Manali by overnight bus or a flight to Bhuntar, then twenty minutes by taxi to Sajla and a five-minute walk. We'll meet you and carry the bags. <a href="/blog/how-to-get-from-delhi-to-manali-and-sajla/">Full directions</a></p>
-  <p><a class="btn btn-light" href="https://wa.me/919148521200?text=Hi%20Tao%2C%20I%27d%20like%20to%20ask%20about%20staying%20with%20you.">WhatsApp +91 91485 21200</a></p>
-  <nav class="find-us" aria-label="Find Tao online"><a href="https://www.booking.com/hotel/in/tao-cafe-amp-stay.html" target="_blank" rel="noopener">Booking.com</a><a href="https://www.agoda.com/tao-cafe-stay/hotel/manali-in.html" target="_blank" rel="noopener">Agoda</a><a href="https://www.airbnb.co.in/rooms/1787046584305911971" target="_blank" rel="noopener">Airbnb</a><a href="https://www.google.com/maps/search/?api=1&query=32.1720,77.1950" target="_blank" rel="noopener">Google Maps</a><a href="https://www.instagram.com/taocafeandstay/" target="_blank" rel="noopener">Instagram</a></nav>
+<section class="evenings" id="evenings" data-chapter="07" data-title="Evenings">
+  <figure class="evening-video"><video class="clip" muted loop playsinline preload="none" data-poster="/assets/video/orchard-sunset.jpg" aria-label="Golden sunset over the ridge, rising through the orchard trees"><source src="/assets/video/orchard-sunset.mp4" type="video/mp4"></video><figcaption>Sunset from the orchard</figcaption></figure>
+  <div>
+    <span class="caps chap"><b>07</b>Evenings</span>
+    <h2>Something on <em>most weeks.</em></h2>
+    <ol>
+      <li><span>A projector in the trees for films after dark.</span></li>
+      <li><span>A telescope for clear nights, which is most of them.</span></li>
+      <li><span>A bonfire and a barbecue, and whoever brought a guitar.</span></li>
+      <li><span>Dinner in a local Himachali home, if you'd like one.</span></li>
+    </ol>
+    <div class="evening-strip">
+      <figure data-tilt><picture><source srcset="/assets/img/film-night.webp" type="image/webp"><img src="/assets/img/film-night.jpg" alt="Outdoor film night at Tao with a projector screen under string lights in the orchard" width="1440" height="960" loading="lazy" decoding="async"></picture><figcaption>Film night</figcaption></figure>
+      <figure data-tilt><picture><source srcset="/assets/img/moon-telescope.webp" type="image/webp"><img src="/assets/img/moon-telescope.jpg" alt="The half moon through the telescope at Tao" width="1800" height="1350" loading="lazy" decoding="async"></picture><figcaption>Telescope night</figcaption></figure>
+      <figure data-tilt><picture><source srcset="/assets/img/work-under-stars.webp" type="image/webp"><img src="/assets/img/work-under-stars.jpg" alt="Laptop in the sit-out at night under the stars" width="1800" height="1350" loading="lazy" decoding="async"></picture><figcaption>Late emails, better view</figcaption></figure>
+    </div>
+  </div>
 </section>
 
-<section id="faq" class="lux-faq">
+<section id="getting-here" data-chapter="08" data-title="Getting here" style="background:var(--cream)">
   <div class="split">
-    <div><span class="caps soft">Questions</span><h2>Before <em>you ask.</em></h2></div>
+    <div><span class="caps chap"><b>08</b>Getting here</span><h2>Delhi to <em>the orchard.</em></h2>
+      <p class="soft" style="margin-top:24px">Full details, with timings, are in <a href="/blog/how-to-get-from-delhi-to-manali-and-sajla/">our travel guide</a>.</p></div>
+    <ol class="steps">
+      <li><strong>Delhi to Manali</strong>Overnight Volvo bus, about 12 to 14 hours, or fly to Kullu–Manali Airport at Bhuntar, 44 km from us.</li>
+      <li><strong>Manali to Sajla</strong>About 20 minutes by taxi along the left bank of the Beas. We can send a driver.</li>
+      <li><strong>Sajla village to the house</strong>Park in the village and walk five to ten minutes. We'll meet you and carry bags.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq" data-chapter="09" data-title="Questions">
+  <div class="split">
+    <div><span class="caps chap"><b>09</b>Questions</span><h2>Before <em>you ask.</em></h2></div>
     <div class="faq"><details><summary>Where is Tao Cafe &amp; Stay?</summary><p>Tao Cafe &amp; Stay is in Sajla, Manali, Himachal Pradesh. It sits inside a working apple orchard at 2,050 m, about 20 minutes by car above Manali town on the left bank of the Beas river.</p></details><details><summary>Is Tao a quiet place to stay in Manali?</summary><p>Yes. There is no road to the door, only two guest rooms and a ten-seat cafe, so there is no traffic, no music from the next guesthouse and no crowd. At night the loudest sound is the Sajla waterfall, which you can hear from the sit-out.</p></details><details><summary>Can I drive to the door?</summary><p>No. Cars park in Sajla village and the house is a five to ten minute walk up through the village and orchard. Tell us when you arrive and we will meet you and help with luggage.</p></details><details><summary>How much does a room cost?</summary><p>A double room is ₹2,500 a night. The whole upper floor, with both bedrooms, both bathrooms, the kitchen, living room and covered sit-out, is ₹7,000 a night. Breakfast is ₹350 per person. Weekly and monthly stays cost less; message us for the rate.</p></details><details><summary>Is the Wi-Fi good enough to work from?</summary><p>Yes. The Wi-Fi handles video calls, and there is a desk in the covered pavilion that looks into the orchard. Guests on month-long stays work from here.</p></details><details><summary>What is there to eat?</summary><p>Breakfast is made in the house. The cafe serves coffee, chai and simple food. The upper floor has a full kitchen, and a village shop covers the basics. Food delivery apps do not reach Sajla, so we can also arrange a meal in a local Himachali home.</p></details><details><summary>Are pets allowed?</summary><p>Yes, pets stay free. Two house dogs live here and will probably meet your dog before you do.</p></details><details><summary>How do I get to Tao from Delhi?</summary><p>Take an overnight bus from Delhi to Manali (about 12 to 14 hours) or fly to Kullu–Manali Airport at Bhuntar, 44 km away. From Manali it is a 20 minute taxi ride to Sajla village, then the short walk up.</p></details><details><summary>When is the best time to visit?</summary><p>Every season works. April brings apple blossom, August to October is harvest with clear days, and December to February usually brings snow to the orchard. Summer weekends are the busiest time in Manali town, which is when being up here matters most.</p></details></div>
   </div>
+</section>
+
+<section class="contact" id="contact" data-chapter="10" data-title="Stay">
+  <span class="caps chap"><b>10</b>Stay with us</span>
+  <h2>Message us with <em>your dates.</em></h2>
+  <a class="btn" href="https://wa.me/919148521200?text=Hi%20Tao%2C%20I%27d%20like%20to%20ask%20about%20staying%20with%20you.">WhatsApp +91 91485 21200</a>
+  <a class="btn btn-ghost" href="https://www.instagram.com/taocafeandstay/">Instagram @taocafeandstay</a>
+  <p>Booking direct costs you nothing extra and us nothing in commission.</p>
+  <nav class="find-us" aria-label="Find Tao online"><a href="https://www.booking.com/hotel/in/tao-cafe-amp-stay.html" target="_blank" rel="noopener">Booking.com</a><a href="https://www.agoda.com/tao-cafe-stay/hotel/manali-in.html" target="_blank" rel="noopener">Agoda</a><a href="https://www.airbnb.co.in/rooms/1787046584305911971" target="_blank" rel="noopener">Airbnb</a><a href="https://www.google.com/maps/search/?api=1&query=32.1720,77.1950" target="_blank" rel="noopener">Google Maps</a><a href="https://www.instagram.com/taocafeandstay/" target="_blank" rel="noopener">Instagram</a></nav>
 </section>
 
 </main>
