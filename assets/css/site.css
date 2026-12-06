@@ -452,3 +452,6 @@ picture img { background: var(--canvas); }
 [dir="rtl"] .prose ul, [dir="rtl"] .prose ol { padding-left: 0; padding-right: 1.2em; }
 [dir="rtl"] .prose .answer { border-left: 0; padding-left: 0; border-right: 2px solid var(--accent); padding-right: 22px; }
 [dir="rtl"] .faq summary { text-align: right; }
+
+/* recording mode (?rec=1): clean frames of the 3D flight for reels */
+.rec .site-head, .rec .chat, .rec .consent, .rec .chapters, .rec .journey-hint, .rec .journey-progress, .rec .journey-loader { display: none !important; }
