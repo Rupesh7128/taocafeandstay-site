@@ -22,6 +22,7 @@ Map: https://www.google.com/maps/search/?api=1&query=32.1720,77.1950
 - [A quiet workation in Manali](https://taocafeandstay.com/workation-in-manali/): Work remotely from an apple orchard above Manali: 150 Mbps internet, a desk in a covered pavilion, two rooms, no traffic. Tao Cafe & Stay, Sajla, Manali.
 - [Home](https://taocafeandstay.com/): the house, rooms, prices, how to get there, FAQ
 - [Prices (plain text)](https://taocafeandstay.com/prices.md)
+- [Full text of every page](https://taocafeandstay.com/llms-full.txt)
 - [Journal](https://taocafeandstay.com/blog/)
 - [The best quiet places to work remotely in Manali](https://taocafeandstay.com/blog/best-quiet-places-to-work-remotely-in-manali/): Where to base yourself in Manali for remote work: Old Manali, Vashisht, Mall Road, Naggar and Sajla compared for quiet, internet, food and getting around, from people who work from Sajla.
 - [Bouldering in Manali: where to climb and when](https://taocafeandstay.com/blog/bouldering-in-manali/): A short guide to bouldering around Manali: the Vashisht and Old Manali boulders, renting crashpads, the season, and further-out areas like Solang and Chattru.
