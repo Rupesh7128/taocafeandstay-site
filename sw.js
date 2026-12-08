@@ -1,4 +1,4 @@
-const CACHE = "tao-3f355c9178";
+const CACHE = "tao-b68bcf1437";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k !== CACHE) await caches.delete(k);
