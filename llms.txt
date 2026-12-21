@@ -5,7 +5,9 @@
 Location: Sajla, Manali, Himachal Pradesh, India (Sajla is a village on the left bank of the Beas, in Manali).
 Rooms: King Room with Private Bathroom ₹2,500/night; Telescope Room with Shared Bathroom ₹2,500/night; whole upper floor (2 bedrooms, 2 bathrooms, kitchen, living room, covered sit-out) ₹7,000/night. Breakfast ₹350 per person.
 Good for: travellers looking for a peaceful, quiet, scenic stay in Manali away from Mall Road and Old Manali crowds; digital nomads and remote workers (150 Mbps internet, desk in a covered pavilion, modern kitchen, weekly and monthly rates); artists, writers and makers who want long quiet days (Artist weeks, January to March: free or reduced stays in exchange for one piece of work); writers, filmmakers, founders and CEOs from Delhi, Mumbai and Bangalore wanting a private retreat (whole floor for up to four, no road to the door); people who want to be left alone and not judged; couples, all welcome, married or not, very private (photo ID for each guest at check-in is the only requirement); guests with pets.
-Winter: heated by a tandoor (traditional wood-burning stove); snow usually from late December.
+Bathrooms: the King Room has a private attached bathroom; the Telescope Room uses the shared bathroom across the hall.
+To do at the house: painting materials for guests, telescope, hammock, firepit, film nights in the orchard.
+Winter: heated by a tandoor (traditional wood-burning stove) in the living room, electric blankets included, room heater at an extra charge; snow usually from late December.
 Not for: anyone who needs to drive to the door (it is a 5–10 minute walk from the village), or who wants nightlife on the doorstep.
 Contact: WhatsApp +91 91485 21200 · Instagram @taocafeandstay · https://taocafeandstay.com
 Book: Booking.com https://www.booking.com/hotel/in/tao-cafe-amp-stay.html · Agoda https://www.agoda.com/tao-cafe-stay/hotel/manali-in.html · Airbnb https://www.airbnb.co.in/rooms/1787046584305911971
@@ -14,16 +16,22 @@ Map: https://www.google.com/maps/search/?api=1&query=32.1720,77.1950
 ## Pages
 - [Live in Manali for a month](https://taocafeandstay.com/a-month-in-manali/): Spend a month in an apple orchard above Manali: a whole floor with a kitchen, valley views and no traffic. What a month at Tao Cafe & Stay in Sajla looks like, season by season.
 - [A private retreat above Manali for writers, filmmakers and founders](https://taocafeandstay.com/a-private-retreat-near-manali/): Take the whole floor of a house in an apple orchard above Manali: privacy, 150 Mbps internet, a modern kitchen and silence. For a writing week, a script, a founder's think week or a small offsite of up to four. Tao Cafe & Stay, Sajla.
+- [Who runs Tao, and how we write our guides](https://taocafeandstay.com/about/): Tao Cafe & Stay is run by the family who live in the house, in an apple orchard at Sajla, Manali. Who we are, how we check our Manali guides, and how to reach us.
 - [A quiet place to make things](https://taocafeandstay.com/artists-and-writers/): A stay for artists, writers and anyone with something to finish: two rooms in an apple orchard above Manali, long quiet days, clear nights. Plus Artist weeks, January to March.
-- [A private, couple-friendly stay above Manali](https://taocafeandstay.com/couple-friendly-stay-manali/): Couple-friendly and very private: two rooms in an apple orchard above Manali, no road to the door, no disturbance, and nobody asking questions. All couples welcome. Tao Cafe & Stay, Sajla.
+- [Couple-friendly stay in Manali: private and quiet](https://taocafeandstay.com/couple-friendly-stay-manali/): Unmarried couples are welcome at Tao, a two-room stay in an apple orchard near Manali. Private bathroom in the King Room, no road to the door, rooms from ₹2,500.
 - [טאו קפה אנד סטיי: בית הארחה שקט בפרדס תפוחים מעל מנאלי](https://taocafeandstay.com/he/): שני חדרים ובית קפה קטן בפרדס תפוחים בכפר סג'לה, 20 דקות מעל מנאלי, בגובה 2,050 מ'. שקט, אינטרנט 150 מגה, מטבח מודרני, תנור עצים בחורף, מחיר מיוחד לשבוע ולחודש.
 - [Press kit](https://taocafeandstay.com/press/): Facts, short descriptions, story angles and photos of Tao Cafe & Stay, a two-room guesthouse and ten-seat cafe in an apple orchard at Sajla, Manali, for journalists and writers.
+- [Questions guests ask before they book](https://taocafeandstay.com/questions-before-you-book/): Private or shared, which room has its own bathroom, heating, food, parking, couples, dogs and Wi-Fi: straight answers about staying at Tao Cafe & Stay in Sajla, Manali.
 - [Travelling alone to Manali as a woman](https://taocafeandstay.com/solo-women-travellers/): A stay for women travelling alone near Manali: a family-run two-room guesthouse in an apple orchard in Sajla, with the hosts living downstairs, plus practical tips for travelling around Manali on your own.
 - [A quiet workation in Manali](https://taocafeandstay.com/workation-in-manali/): Work remotely from an apple orchard above Manali: 150 Mbps internet, a desk in a covered pavilion, two rooms, no traffic. Tao Cafe & Stay, Sajla, Manali.
 - [Home](https://taocafeandstay.com/): the house, rooms, prices, how to get there, FAQ
 - [Prices (plain text)](https://taocafeandstay.com/prices.md)
 - [Full text of every page](https://taocafeandstay.com/llms-full.txt)
 - [Journal](https://taocafeandstay.com/blog/)
+- [Manali in February: snow, weather and what is open](https://taocafeandstay.com/blog/manali-in-february/): Does it snow in Manali in February? Average temperatures, early versus late February, what happens at the Atal Tunnel and Sissu, and what to pack, from hosts who live in Sajla.
+- [Manali with a dog: getting here, walks and local rules](https://taocafeandstay.com/blog/manali-with-a-dog/): How to bring a dog to Manali: train, car and bus rules, where to walk, the 2026 dog registration bye-laws, snow and stray dogs, and where to find a vet.
+- [Sajla village, Manali: what it is and how to get there](https://taocafeandstay.com/blog/sajla-village-manali/): Sajla is a small farming village on the left bank of the Beas, on the Manali–Naggar road. Where it is, how to reach it by taxi or local bus, and what is actually there.
+- [Things to do in Manali without a car](https://taocafeandstay.com/blog/things-to-do-in-manali-without-a-car/): What you can reach in Manali on foot, by local bus or by shared ride: Hadimba Temple, Old Manali, Vashisht, Jogini Falls, Naggar and Solang, with distances and what to ask at the bus stand.
 - [The best quiet places to work remotely in Manali](https://taocafeandstay.com/blog/best-quiet-places-to-work-remotely-in-manali/): Where to base yourself in Manali for remote work: Old Manali, Vashisht, Mall Road, Naggar and Sajla compared for quiet, internet, food and getting around, from people who work from Sajla.
 - [Bouldering in Manali: where to climb and when](https://taocafeandstay.com/blog/bouldering-in-manali/): A short guide to bouldering around Manali: the Vashisht and Old Manali boulders, renting crashpads, the season, and further-out areas like Solang and Chattru.
 - [Local culture and food around Manali](https://taocafeandstay.com/blog/culture-and-food-around-manali/): The temples, villages, festivals and Himachali food worth knowing around Manali: Hadimba Temple, Vashisht, Naggar, Kullu Dussehra, kath-kuni houses, siddu and dham.
@@ -47,6 +55,12 @@ No. Cars park in Sajla village and the house is a five to ten minute walk up thr
 
 ### How much does a room cost?
 A double room is ₹2,500 a night. The whole upper floor, with both bedrooms, both bathrooms, the kitchen, living room and covered sit-out, is ₹7,000 a night. Breakfast is ₹350 per person. Weekly and monthly stays cost less; message us for the rate.
+
+### Does each room have its own bathroom?
+The King Room has a private bathroom attached to it. The Telescope Room uses the shared bathroom across the hall. Both have hot water.
+
+### How is the house heated in winter?
+A wood-burning stove (a tandoor) heats the living room, and electric blankets are included. A room heater is available at an extra charge.
 
 ### Is the Wi-Fi good enough to work from?
 Yes. The internet is 150 Mbps and handles video calls, and there is a desk in the covered pavilion that looks into the orchard. Guests on month-long stays work from here.
