@@ -12,13 +12,13 @@ Quietly beautiful. Two rooms and a small cafe in an apple orchard above Manali.
 The Kullu valley The Beas runs north to Manali. Above the deodar forest, the snow starts.
 Past Naggar Sajla is on the left bank of the Beas, twenty minutes below Manali.
 Sajla, from above There it is. One house in the middle of an apple orchard, 2,050 m up.
-All the way round Apple trees on every side. The village below. The Pir Panjal behind.
+All the way round Apple trees on every side. The valley below. The Pir Panjal behind.
 The last bit The road ends in the village. Five minutes on foot, through the trees.
 Tao The lights are on. Someone has put the kettle on.
 From the sit-out Manali's lights below. Snow above. Two rooms, no traffic.
 WhatsApp us See the rooms
 Loading the valley
-Scroll to walk up
+Scroll to walk in
 At a glance Two rooms, one orchard, no traffic.
 Rooms 2 · ₹2,500 a night
 Whole upper floor ₹7,000 a night
@@ -47,10 +47,10 @@ Cafe Ten seats
 Nearest traffic Down the hill
 Check-in / out 12:00 / 10:00
 Pets Welcome, free
-03 The walk up Five minutes, past houses and apple trees.
-Pack so you can carry it. We'll meet you at the bottom.
-The path up
-Look back down
+03 The walk down Five minutes, past houses and apple trees.
+Pack so you can carry it. We'll meet you in the village.
+The path down
+The valley, on the way
 Halfway: the pavilion
 The orchard
 The light up here
@@ -134,7 +134,7 @@ Tao Cafe & Stay is in Sajla, Manali, Himachal Pradesh. It sits inside a working 
 Is Tao a quiet place to stay in Manali?
 Yes. There is no road to the door, only two guest rooms and a ten-seat cafe, so there is no traffic, no music from the next guesthouse and no crowd. At night the loudest sound is the Sajla waterfall, which you can hear from the sit-out.
 Can I drive to the door?
-No. Cars park in Sajla village and the house is a five to ten minute walk up through the village and orchard. Tell us when you arrive and we will meet you and help with luggage.
+No. Cars park in Sajla village and the house is a five to ten minute walk downhill through the village and orchard. That means uphill when you leave, so pack light. Tell us when you arrive and we will meet you and help with luggage.
 How much does a room cost?
 A double room is ₹2,500 a night. The whole upper floor, with both bedrooms, both bathrooms, the kitchen, living room and covered sit-out, is ₹7,000 a night. Breakfast is ₹350 per person. Weekly and monthly stays cost less; message us for the rate.
 Does each room have its own bathroom?
@@ -148,7 +148,7 @@ Breakfast is made in the house. The cafe serves coffee, chai and simple food. Th
 Are pets allowed?
 Yes, pets stay free. Two house dogs live here and will probably meet your dog before you do.
 How do I get to Tao from Delhi?
-Take an overnight bus from Delhi to Manali (about 12 to 14 hours) or fly to Kullu–Manali Airport at Bhuntar, 44 km away. From Manali it is a 20 minute taxi ride to Sajla village, then the short walk up.
+Take an overnight bus from Delhi to Manali (about 12 to 14 hours) or fly to Kullu–Manali Airport at Bhuntar, 44 km away. From Manali it is a 20 minute taxi ride to Sajla village, then the short walk down to the house.
 When is the best time to visit?
 Every season works. April brings apple blossom, August to October is harvest with clear days, and December to February usually brings snow to the orchard. Summer weekends are the busiest time in Manali town, which is when being up here matters most.
 More questions, answered
@@ -459,7 +459,7 @@ A wood-burning stove (a tandoor) heats the living room, and electric blankets ar
 What can we eat?
 Breakfast is ₹350 per person. The cafe serves coffee, chai and simple food, the kitchen is yours to use, and a village shop covers the basics. Food delivery apps do not reach Sajla.
 Can we drive to the house?
-No. You park in Sajla village and walk five to ten minutes. Tell us when you arrive and we will meet you and help with the bags.
+No. You park in Sajla village and walk five to ten minutes, downhill on the way in and uphill when you leave. Tell us when you arrive and we will meet you and help with the bags.
 Are unmarried couples welcome?
 Yes. All couples are welcome and nobody asks. We need a photo ID for each guest at check-in.
 Can we bring a dog?
@@ -482,7 +482,7 @@ Tao Cafe & Stay is a family-run guesthouse with two guest rooms in an apple orch
 What helps when you travel alone
 A family in the house. We live downstairs. You are a guest in a home, not a room in a big hotel.
 Only two guest rooms. You will know who else is staying, and you can take the whole floor if you prefer.
-Met on arrival. We meet you in Sajla village, help with your bags and walk up with you.
+Met on arrival. We meet you in Sajla village, help with your bags and walk down with you.
 Quiet, with company when you want it. Keep to yourself, or join a film night or a meal with the family.
 150 Mbps internet for staying in touch at home, and a modern kitchen if you would rather cook than go out at night.
 Tips for travelling around Manali on your own
@@ -497,7 +497,7 @@ Message us on WhatsApp
 Booking.com Agoda Airbnb Google Maps Instagram
 Questions
 Is Tao good for a woman travelling alone?
-Tao suits women travelling alone: the family who run it live downstairs, there are only two guest rooms, and we meet you in Sajla village when you arrive and walk up with you. You can reach us on WhatsApp at any time during your stay.
+Tao suits women travelling alone: the family who run it live downstairs, there are only two guest rooms, and we meet you in Sajla village when you arrive and walk down with you. You can reach us on WhatsApp at any time during your stay.
 How do I get from Manali to Tao safely?
 Tell us your arrival time and we will help you find a taxi from Manali and meet you in Sajla village. The last five minutes are a walk through the village with one of us.
 Can I book a single room?
@@ -523,7 +523,7 @@ No road to the door. Cars stop in the village; the last five minutes are on foot
 What to know before you come
 Food delivery apps do not reach Sajla. You cook, eat with the family, or go down to Manali.
 Winter (December to February) usually brings snow. The tandoor keeps the living space warm; bring warm layers anyway and plan an extra day around travel.
-Pack a bag you can carry up a village path.
+Pack a bag you can carry on a village path. It is downhill when you arrive and uphill when you leave.
 Rates
 A room is ₹2,500 a night; the whole upper floor is ₹7,000 a night. Weekly and monthly stays cost less. Message us with your dates and we will send the long-stay rate.
 More on spending longer here: a month in Manali .
@@ -636,7 +636,7 @@ Do you take a dog of this size, and is there a charge?
 Can the dog sleep in the room?
 Are there other animals on the property?
 Is there a road nearby, and is the garden fenced?
-Pets are welcome at Tao Cafe & Stay , our two-room guesthouse in an apple orchard at Sajla, about 20 minutes above Manali. There is no road to the door, which means no traffic outside it, and also a 5–10 minute walk up from the village. We meet you there and carry bags. The dog walks. Tell us about yours on WhatsApp before you book, and ask us anything on the list above.
+Pets are welcome at Tao Cafe & Stay , our two-room guesthouse in an apple orchard at Sajla, about 20 minutes above Manali. There is no road to the door, which means no traffic outside it, and also a 5–10 minute walk down from the village. We meet you there and carry bags. The dog walks. Tell us about yours on WhatsApp before you book, and ask us anything on the list above.
 Sources: Indian Railways luggage rules ; Citizen Matters on taking a pet by train (2021); TeamLease RegTech's summary of the Municipal Council Manali dog bye-laws, 2026; Travel Coffee on Manali with pets (September 2026); CheckMyBus on pets on Indian buses ; Manali Strays . We read summaries of the bye-laws, not the gazette itself. Rules, fees and clinic hours change, so check before you travel.
 
 ---
@@ -676,7 +676,7 @@ A torch after dark. Village paths are not lit like a town.
 Shops, cash and supplies. Do the serious shopping and cash withdrawal in Manali before you come up. For what is available in the village on a given week, ask us.
 Sajla, Naggar and the left bank
 Carry on down the same road and you reach Naggar, about 20 to 22 km from Manali. It was the capital of the Kullu kingdom until the seat moved to Kullu in 1660, and the castle is still there. Sajla makes a reasonable base for it: you are already on the right road, and already past Manali's traffic.
-We run Tao Cafe & Stay in an apple orchard at Sajla, at 2,050 m: two rooms and a ten-seat cafe, a five to ten minute walk up from the village because no road reaches the door. We meet guests in the village and carry bags. Rooms are ₹2,500 a night. If you are thinking of a longer stay, see a month in Manali , or message us on WhatsApp .
+We run Tao Cafe & Stay in an apple orchard at Sajla, at 2,050 m: two rooms and a ten-seat cafe, a five to ten minute walk down from the village because no road reaches the door. We meet guests in the village and carry bags. Rooms are ₹2,500 a night. If you are thinking of a longer stay, see a month in Manali , or message us on WhatsApp .
 Sources: Census 2011 village data for Sajla (population and households); Manali Tourism on Sajla waterfall (temple and waterfall walk, bus access); Incredible India on Naggar . Published distances to Sajla range from about 10 km to 28 km; the drive time is our own.
 
 ---
@@ -828,7 +828,7 @@ The drive from Delhi is roughly 540 km via Chandigarh and Mandi. Leave early so 
 The last stretch: Manali to Sajla
 Taxi from Manali. Sajla is about 20 minutes from Manali town along the road on the left bank of the Beas. Agree the fare before you set off, or message us and we will send a driver we know.
 Park in the village. The road ends in Sajla village. Cars cannot reach most houses, including ours.
-Walk up. Five to ten minutes on foot through the village and the orchard. Tell us your arrival time and we will meet you and help with bags.
+Walk down. Five to ten minutes on foot through the village and the orchard. Tell us your arrival time and we will meet you and help with bags.
 What to pack for the walk
 A backpack or soft bag rather than a large hard suitcase.
 Shoes with grip, especially from December to February when paths can be icy.
@@ -890,7 +890,7 @@ Town, cafés and villages stay open. A few seasonal places close, but most of Ma
 Is Manali crowded in winter?
 Most of the winter is calm, the quietest time of year after the monsoon. The exception is the week from Christmas to New Year, when Manali town fills up and the roads to Solang get slow. Outside that week, winter is when Manali feels most like the mountain town it used to be.
 What winter is like in Sajla
-Sajla is at about 2,050 m, roughly the same height as Manali town, so it gets the same snow. At Tao, evenings are spent around the tandoor, the traditional wood-burning stove that heats the house. The apple trees are bare, the valley opens up, and the sky on clear nights is very good for the telescope. The walk up from the village can be icy after snow, so we clear the path and walk guests up.
+Sajla is at about 2,050 m, roughly the same height as Manali town, so it gets the same snow. At Tao, evenings are spent around the tandoor, the traditional wood-burning stove that heats the house. The apple trees are bare, the valley opens up, and the sky on clear nights is very good for the telescope. The walk down from the village can be icy after snow, so we clear the path and walk guests down.
 What to pack
 Thermal base layers, a warm jacket, a hat and gloves.
 Waterproof shoes or boots with grip.
@@ -909,7 +909,7 @@ By Rupesh Kumar , host at Tao Cafe & Stay, Sajla, Manali · Updated 6 December 2
 For a quiet 3 days in Manali, base yourself outside the town, walk to a waterfall, visit Hadimba Temple and Old Manali early, and keep evenings free. For 5 active days, add Jogini Falls, a day of bouldering around Vashisht and a short trek such as Beas Kund. For a slow week, add Naggar, a village meal and days with no plan at all.
 All three plans assume you stay at Tao in Sajla, twenty minutes above Manali, but they work from anywhere on the quieter side of the valley.
 3 quiet days
-Day 1, arrive: overnight bus from Delhi, taxi to Sajla, five-minute walk up. Sleep, eat, sit in the orchard. Walk to Sajla waterfall in the late afternoon.
+Day 1, arrive: overnight bus from Delhi, taxi to Sajla, five-minute walk down. Sleep, eat, sit in the orchard. Walk to Sajla waterfall in the late afternoon.
 Day 2, the old town: early to Hadimba Temple before the crowds, then Old Manali and the Manu temple. Lunch in Old Manali, back up the hill by mid-afternoon. A film under the apple trees if it is a film night.
 Day 3, slow: breakfast outside, a hammock, a book. Leave on the evening bus.
 5 active days
@@ -1023,7 +1023,7 @@ Solang Valley is where Manali goes for snow, skiing and paragliding. Daytime bri
 Naggar: old, slow and further away
 Naggar, south of Manali on the left bank, has the 15th-century Naggar Castle and the Roerich estate and gallery. It is calm and full of character, but most of Manali's cafés and trailheads are a drive away.
 Sajla: orchards above Manali
-Sajla is a village of apple orchards on the left bank of the Beas, about 20 minutes by car above Manali town, at around 2,050 m. There is a waterfall above the village that you can hear on quiet evenings. Most houses, ours included, have no road to the door: you park in the village and walk up for five to ten minutes. That walk is the reason it is quiet.
+Sajla is a village of apple orchards on the left bank of the Beas, about 20 minutes by car above Manali town, at around 2,050 m. There is a waterfall above the village that you can hear on quiet evenings. Most houses, ours included, have no road to the door: you park in the village and walk for five to ten minutes. That walk is the reason it is quiet.
 It is not for everyone. There are no cafés on every corner (there is one ten-seat café, which is ours), food delivery apps do not reach the village, and you will take a taxi to go into town.
 Full disclosure: we run Tao Cafe & Stay , a two-room guesthouse and café in an orchard in Sajla, Manali. If Sajla sounds right, we would be glad to have you. If Old Manali sounds more like your trip, that is a good choice too.
 Five questions to ask any host before you book
